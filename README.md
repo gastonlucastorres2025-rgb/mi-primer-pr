@@ -1,12 +1,12 @@
 # Mi Primer PR
 
-Este es un proyecto de practica para aprender a usar Git y GitHub.
+Este es un proyecto de práctica para aprender a usar Git y GitHub.
 
-## Que hace
+## Qué hace
 
 Este script saluda al usuario por consola.
 
-## Como usarlo
+## Cómo usarlo
 
 ```
 python saludo.py
